@@ -7,8 +7,7 @@ It is **not an official Helios release**. See [NOTICE.txt](NOTICE.txt) for what 
 - **Installs as** "Helios Dev Custom" in `Program Files\Helios Virtual Cockpit\Helios Dev Custom`, alongside regular Helios.
 - **Adds:** Find All / Replace, Group (Ctrl+G) / Ungroup (Ctrl+U), proportional resizing, images that keep the object's size,
   Ctrl+wheel zoom toward the pointer and side scrolling, alphabetical lists, and a Bindings panel with Input/Output
-  grouping (Tools > Options > Classic Bindings Layout switches back to the original layout),
-  and a DCS Kneeboard Position control that sets where the DCS kneeboard opens.
+  grouping (Tools > Options > Classic Bindings Layout switches back to the original layout).
 - **Build it yourself:** see [HOW-TO-BUILD.txt](HOW-TO-BUILD.txt).
 
 Based on official Helios: https://github.com/HeliosVirtualCockpit/Helios. The original Helios README follows.

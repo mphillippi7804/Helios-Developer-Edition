@@ -1,3 +1,0 @@
-﻿@@ -4267,426 +4267,12 @@
- d_viewport%0D%0A
--%0D%0A-- Helios: open the kneeboard where the HELIOS_KNEEBOARD viewport in the monitor setup places it%0D%0Alocal helios_kneeboard_viewport = find_viewport(%22HELIOS_KNEEBOARD%22)%0D%0Aif helios_kneeboard_viewport then%0D%0A%09dedicated_viewport        = %7Bhelios_kneeboard_viewport.x, helios_kneeboard_viewport.y, helios_kneeboard_viewport.width, helios_kneeboard_viewport.height%7D%0D%0A%09dedicated_viewport_arcade = dedicated_viewport%0D%0Aend%0D%0A
